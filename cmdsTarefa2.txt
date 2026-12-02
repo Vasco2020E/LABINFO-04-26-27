@@ -1,0 +1,13 @@
+    1  touch identificacao.txt
+    2  git status
+    3  git add .
+    4  git status
+    5  git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+    6  git push
+    7  mkdir js css
+    8  cd js
+    9  echo "//ficheiro de script" > script.js
+   10  touch ../css/style.css
+   11  cd ..
+   12  ls css
+   13  history > cmdsTarefa2.txt
